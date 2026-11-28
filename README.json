@@ -88,7 +88,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10016,
+                "stars": 10015,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:40:39.270Z"
@@ -164,7 +164,7 @@
                 "open_issues": 521,
                 "owner": "yahoo",
                 "repo": "CMAK",
-                "stars": 11911,
+                "stars": 11910,
                 "topics": [
                   "big-data",
                   "cluster-management",
@@ -208,7 +208,7 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1848,
+                "open_issues": 1851,
                 "owner": "numba",
                 "repo": "numba",
                 "stars": 11227,
@@ -240,7 +240,7 @@
                 "open_issues": 788,
                 "owner": "NVIDIA",
                 "repo": "cuml",
-                "stars": 5330,
+                "stars": 5329,
                 "topics": [
                   "cuda",
                   "gpu",
@@ -306,7 +306,7 @@
                 "open_issues": 831,
                 "owner": "NVIDIA",
                 "repo": "cutlass",
-                "stars": 10782,
+                "stars": 10783,
                 "topics": [
                   "cpp",
                   "cuda",
@@ -391,7 +391,7 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1848,
+                "open_issues": 1851,
                 "owner": "numba",
                 "repo": "numba",
                 "stars": 11227,
@@ -423,7 +423,7 @@
                 "open_issues": 788,
                 "owner": "NVIDIA",
                 "repo": "cuml",
-                "stars": 5330,
+                "stars": 5329,
                 "topics": [
                   "cuda",
                   "gpu",
@@ -581,7 +581,7 @@
                 "open_issues": 781,
                 "owner": "microsoft",
                 "repo": "AirSim",
-                "stars": 18639,
+                "stars": 18637,
                 "topics": [
                   "ai",
                   "airsim",
@@ -645,11 +645,11 @@
                 "id": 28635894,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T16:10:06Z",
+                "last_commit": "2026-11-28T02:47:56Z",
                 "open_issues": 29,
                 "owner": "alicevision",
                 "repo": "AliceVision",
-                "stars": 3543,
+                "stars": 3544,
                 "topics": [
                   "3d-computer-vision",
                   "3d-reconstruction",
@@ -680,11 +680,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T22:47:58Z",
-                "open_issues": 989,
+                "last_commit": "2026-11-28T20:03:35Z",
+                "open_issues": 976,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14719,
+                "stars": 14724,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -961,7 +961,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:18:23.263Z",
+    "last_updated": "2026-11-28T23:31:58.027Z",
     "original_repository_info": {
       "archived": false,
       "description": "LiDAR Guide ",
